@@ -1,0 +1,1699 @@
+{
+  "counts": {
+    "records_seen": 241,
+    "records_enumerated": 241,
+    "records_skipped": 8,
+    "records_fetched": 0,
+    "records_unchanged": 0,
+    "records_written": 0,
+    "records_failed": 233,
+    "records_unindexed": 0,
+    "records_pruned": 0,
+    "prune_refused": 0,
+    "collisions": 0,
+    "sources_fetched": 0,
+    "files_written": 0
+  },
+  "timings": {},
+  "upstream_errors": {
+    "UpstreamError": 232,
+    "ParseError": 1
+  },
+  "lists": {
+    "failed": [
+      {
+        "id": "OMG AMI4CCM 1.1",
+        "url": "https://www.omg.org/spec/AMI4CCM/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG AMI4CCM 1.1: Unable acces https://www.omg.org/spec/AMI4CCM/1.1 (429)"
+      },
+      {
+        "id": "OMG AMSM 1.1",
+        "url": "https://www.omg.org/spec/AMSM/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG AMSM 1.1: Unable acces https://www.omg.org/spec/AMSM/1.1 (429)"
+      },
+      {
+        "id": "OMG AML 1.0",
+        "url": "https://www.omg.org/spec/AML/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG AML 1.0: Unable acces https://www.omg.org/spec/AML/1.0 (429)"
+      },
+      {
+        "id": "OMG ALMAS 1.5 Beta1",
+        "url": "https://www.omg.org/spec/ALMAS/1.5/Beta1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG ALMAS 1.5 Beta1: Unable acces https://www.omg.org/spec/ALMAS/1.5/Beta1 (429)"
+      },
+      {
+        "id": "OMG ASCMM 1.0",
+        "url": "https://www.omg.org/spec/ASCMM/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG ASCMM 1.0: Unable acces https://www.omg.org/spec/ASCMM/1.0 (429)"
+      },
+      {
+        "id": "OMG API4KP 1.0",
+        "url": "https://www.omg.org/spec/API4KP/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG API4KP 1.0: Unable acces https://www.omg.org/spec/API4KP/1.0 (429)"
+      },
+      {
+        "id": "OMG ASCPEM 1.0",
+        "url": "https://www.omg.org/spec/ASCPEM/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG ASCPEM 1.0: Unable acces https://www.omg.org/spec/ASCPEM/1.0 (429)"
+      },
+      {
+        "id": "OMG ASCDPM 1.0",
+        "url": "https://www.omg.org/spec/ASCDPM/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG ASCDPM 1.0: Unable acces https://www.omg.org/spec/ASCDPM/1.0 (429)"
+      },
+      {
+        "id": "OMG ASTM 1.0",
+        "url": "https://www.omg.org/spec/ASTM/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG ASTM 1.0: Unable acces https://www.omg.org/spec/ASTM/1.0 (429)"
+      },
+      {
+        "id": "OMG ATDM 1.0",
+        "url": "https://www.omg.org/spec/ATDM/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG ATDM 1.0: Unable acces https://www.omg.org/spec/ATDM/1.0 (429)"
+      },
+      {
+        "id": "OMG ATC 1.0",
+        "url": "https://www.omg.org/spec/ATC/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG ATC 1.0: Unable acces https://www.omg.org/spec/ATC/1.0 (429)"
+      },
+      {
+        "id": "OMG ATDM2 1.0",
+        "url": "https://www.omg.org/spec/ATDM2/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG ATDM2 1.0: Unable acces https://www.omg.org/spec/ATDM2/1.0 (429)"
+      },
+      {
+        "id": "OMG ATLAS 1.0",
+        "url": "https://www.omg.org/spec/ATLAS/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG ATLAS 1.0: Unable acces https://www.omg.org/spec/ATLAS/1.0 (429)"
+      },
+      {
+        "id": "OMG AVSTR 1.0",
+        "url": "https://www.omg.org/spec/AVSTR/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG AVSTR 1.0: Unable acces https://www.omg.org/spec/AVSTR/1.0 (429)"
+      },
+      {
+        "id": "OMG BACM 1.2 Beta1",
+        "url": "https://www.omg.org/spec/BACM/1.2/Beta1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG BACM 1.2 Beta1: Unable acces https://www.omg.org/spec/BACM/1.2/Beta1 (429)"
+      },
+      {
+        "id": "OMG BKPMN 1.0 Beta1",
+        "url": "https://www.omg.org/spec/BKPMN/1.0/Beta1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG BKPMN 1.0 Beta1: Unable acces https://www.omg.org/spec/BKPMN/1.0/Beta1 (429)"
+      },
+      {
+        "id": "OMG BMM 1.3",
+        "url": "https://www.omg.org/spec/BMM/1.3",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG BMM 1.3: Unable acces https://www.omg.org/spec/BMM/1.3 (429)"
+      },
+      {
+        "id": "OMG BPDM 1.0",
+        "url": "https://www.omg.org/spec/BPDM/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG BPDM 1.0: Unable acces https://www.omg.org/spec/BPDM/1.0 (429)"
+      },
+      {
+        "id": "OMG BPMN 2.0.2",
+        "url": "https://www.omg.org/spec/BPMN/2.0.2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG BPMN 2.0.2: Unable acces https://www.omg.org/spec/BPMN/2.0.2 (429)"
+      },
+      {
+        "id": "OMG BPMM 1.0",
+        "url": "https://www.omg.org/spec/BPMM/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG BPMM 1.0: Unable acces https://www.omg.org/spec/BPMM/1.0 (429)"
+      },
+      {
+        "id": "OMG C 1.0",
+        "url": "https://www.omg.org/spec/C/1.0",
+        "phase": "fetch",
+        "error": "ParseError",
+        "message": "Failed to match: expected one of [[\\x41-\\x5a], [\\x61-\\x7a], [\\x30-\\x39], [+]] at line 1 char 6."
+      },
+      {
+        "id": "OMG BQS 1.0",
+        "url": "https://www.omg.org/spec/BQS/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG BQS 1.0: Unable acces https://www.omg.org/spec/BQS/1.0 (429)"
+      },
+      {
+        "id": "OMG BPMNProfile 1.0",
+        "url": "https://www.omg.org/spec/BPMNProfile/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG BPMNProfile 1.0: Unable acces https://www.omg.org/spec/BPMNProfile/1.0 (429)"
+      },
+      {
+        "id": "OMG BSA 1.0",
+        "url": "https://www.omg.org/spec/BSA/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG BSA 1.0: Unable acces https://www.omg.org/spec/BSA/1.0 (429)"
+      },
+      {
+        "id": "OMG C2WSDL 1.2.1",
+        "url": "https://www.omg.org/spec/C2WSDL/1.2.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG C2WSDL 1.2.1: Unable acces https://www.omg.org/spec/C2WSDL/1.2.1 (429)"
+      },
+      {
+        "id": "OMG C2MS 1.2.1",
+        "url": "https://www.omg.org/spec/C2MS/1.2.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG C2MS 1.2.1: Unable acces https://www.omg.org/spec/C2MS/1.2.1 (429)"
+      },
+      {
+        "id": "OMG C2INAV 1.3",
+        "url": "https://www.omg.org/spec/C2INAV/1.3",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG C2INAV 1.3: Unable acces https://www.omg.org/spec/C2INAV/1.3 (429)"
+      },
+      {
+        "id": "OMG CAD 1.2",
+        "url": "https://www.omg.org/spec/CAD/1.2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG CAD 1.2: Unable acces https://www.omg.org/spec/CAD/1.2 (429)"
+      },
+      {
+        "id": "OMG CCCMP 1.0",
+        "url": "https://www.omg.org/spec/CCCMP/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG CCCMP 1.0: Unable acces https://www.omg.org/spec/CCCMP/1.0 (429)"
+      },
+      {
+        "id": "OMG CCM 4.0",
+        "url": "https://www.omg.org/spec/CCM/4.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG CCM 4.0: Unable acces https://www.omg.org/spec/CCM/4.0 (429)"
+      },
+      {
+        "id": "OMG CCMP 1.0",
+        "url": "https://www.omg.org/spec/CCMP/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG CCMP 1.0: Unable acces https://www.omg.org/spec/CCMP/1.0 (429)"
+      },
+      {
+        "id": "OMG CDSS 1.0",
+        "url": "https://www.omg.org/spec/CDSS/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG CDSS 1.0: Unable acces https://www.omg.org/spec/CDSS/1.0 (429)"
+      },
+      {
+        "id": "OMG CMMN 1.1",
+        "url": "https://www.omg.org/spec/CMMN/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG CMMN 1.1: Unable acces https://www.omg.org/spec/CMMN/1.1 (429)"
+      },
+      {
+        "id": "OMG COBOL 1.0",
+        "url": "https://www.omg.org/spec/COBOL/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG COBOL 1.0: Unable acces https://www.omg.org/spec/COBOL/1.0 (429)"
+      },
+      {
+        "id": "OMG COAS 1.0",
+        "url": "https://www.omg.org/spec/COAS/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG COAS 1.0: Unable acces https://www.omg.org/spec/COAS/1.0 (429)"
+      },
+      {
+        "id": "OMG CORBA 3.4",
+        "url": "https://www.omg.org/spec/CORBA/3.4",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG CORBA 3.4: Unable acces https://www.omg.org/spec/CORBA/3.4 (429)"
+      },
+      {
+        "id": "OMG COLL 1.0.1",
+        "url": "https://www.omg.org/spec/COLL/1.0.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG COLL 1.0.1: Unable acces https://www.omg.org/spec/COLL/1.0.1 (429)"
+      },
+      {
+        "id": "OMG CONC 1.0",
+        "url": "https://www.omg.org/spec/CONC/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG CONC 1.0: Unable acces https://www.omg.org/spec/CONC/1.0 (429)"
+      },
+      {
+        "id": "OMG CORBABINDING 1.0",
+        "url": "https://www.omg.org/spec/CORBABINDING/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG CORBABINDING 1.0: Unable acces https://www.omg.org/spec/CORBABINDING/1.0 (429)"
+      },
+      {
+        "id": "OMG CORBAe 1.0",
+        "url": "https://www.omg.org/spec/CORBAe/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG CORBAe 1.0: Unable acces https://www.omg.org/spec/CORBAe/1.0 (429)"
+      },
+      {
+        "id": "OMG CPP 1.3",
+        "url": "https://www.omg.org/spec/CPP/1.3",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG CPP 1.3: Unable acces https://www.omg.org/spec/CPP/1.3 (429)"
+      },
+      {
+        "id": "OMG CORP 1.0",
+        "url": "https://www.omg.org/spec/CORP/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG CORP 1.0: Unable acces https://www.omg.org/spec/CORP/1.0 (429)"
+      },
+      {
+        "id": "OMG CPP11 1.7",
+        "url": "https://www.omg.org/spec/CPP11/1.7",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG CPP11 1.7: Unable acces https://www.omg.org/spec/CPP11/1.7 (429)"
+      },
+      {
+        "id": "OMG CSAR 1.0",
+        "url": "https://www.omg.org/spec/CSAR/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG CSAR 1.0: Unable acces https://www.omg.org/spec/CSAR/1.0 (429)"
+      },
+      {
+        "id": "OMG CSRM 1.1",
+        "url": "https://www.omg.org/spec/CSRM/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG CSRM 1.1: Unable acces https://www.omg.org/spec/CSRM/1.1 (429)"
+      },
+      {
+        "id": "OMG CTS2 1.2",
+        "url": "https://www.omg.org/spec/CTS2/1.2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG CTS2 1.2: Unable acces https://www.omg.org/spec/CTS2/1.2 (429)"
+      },
+      {
+        "id": "OMG CURR 1.0",
+        "url": "https://www.omg.org/spec/CURR/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG CURR 1.0: Unable acces https://www.omg.org/spec/CURR/1.0 (429)"
+      },
+      {
+        "id": "OMG Commons 1.3",
+        "url": "https://www.omg.org/spec/Commons/1.3",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG Commons 1.3: Unable acces https://www.omg.org/spec/Commons/1.3 (429)"
+      },
+      {
+        "id": "OMG CWM 1.1",
+        "url": "https://www.omg.org/spec/CWM/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG CWM 1.1: Unable acces https://www.omg.org/spec/CWM/1.1 (429)"
+      },
+      {
+        "id": "OMG DAF 1.0",
+        "url": "https://www.omg.org/spec/DAF/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG DAF 1.0: Unable acces https://www.omg.org/spec/DAF/1.0 (429)"
+      },
+      {
+        "id": "OMG DAIS 1.1",
+        "url": "https://www.omg.org/spec/DAIS/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG DAIS 1.1: Unable acces https://www.omg.org/spec/DAIS/1.1 (429)"
+      },
+      {
+        "id": "OMG DD 1.1",
+        "url": "https://www.omg.org/spec/DD/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG DD 1.1: Unable acces https://www.omg.org/spec/DD/1.1 (429)"
+      },
+      {
+        "id": "OMG DDS4CCM 1.1",
+        "url": "https://www.omg.org/spec/DDS4CCM/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG DDS4CCM 1.1: Unable acces https://www.omg.org/spec/DDS4CCM/1.1 (429)"
+      },
+      {
+        "id": "OMG DDS 1.4",
+        "url": "https://www.omg.org/spec/DDS/1.4",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG DDS 1.4: Unable acces https://www.omg.org/spec/DDS/1.4 (429)"
+      },
+      {
+        "id": "OMG DEPL 4.0",
+        "url": "https://www.omg.org/spec/DEPL/4.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG DEPL 4.0: Unable acces https://www.omg.org/spec/DEPL/4.0 (429)"
+      },
+      {
+        "id": "OMG DOL 1.0",
+        "url": "https://www.omg.org/spec/DOL/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG DOL 1.0: Unable acces https://www.omg.org/spec/DOL/1.0 (429)"
+      },
+      {
+        "id": "OMG DMN 1.7 Beta1",
+        "url": "https://www.omg.org/spec/DMN/1.7/Beta1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG DMN 1.7 Beta1: Unable acces https://www.omg.org/spec/DMN/1.7/Beta1 (429)"
+      },
+      {
+        "id": "OMG DPP 1.0",
+        "url": "https://www.omg.org/spec/DPP/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG DPP 1.0: Unable acces https://www.omg.org/spec/DPP/1.0 (429)"
+      },
+      {
+        "id": "OMG DPROD 1.0 Beta2",
+        "url": "https://www.omg.org/spec/DPROD/1.0/Beta2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG DPROD 1.0 Beta2: Unable acces https://www.omg.org/spec/DPROD/1.0/Beta2 (429)"
+      },
+      {
+        "id": "OMG DRAPI 1.0",
+        "url": "https://www.omg.org/spec/DRAPI/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG DRAPI 1.0: Unable acces https://www.omg.org/spec/DRAPI/1.0 (429)"
+      },
+      {
+        "id": "OMG DSS 2.0",
+        "url": "https://www.omg.org/spec/DSS/2.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG DSS 2.0: Unable acces https://www.omg.org/spec/DSS/2.0 (429)"
+      },
+      {
+        "id": "OMG DTV 1.3",
+        "url": "https://www.omg.org/spec/DTV/1.3",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG DTV 1.3: Unable acces https://www.omg.org/spec/DTV/1.3 (429)"
+      },
+      {
+        "id": "OMG EAI 1.0",
+        "url": "https://www.omg.org/spec/EAI/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG EAI 1.0: Unable acces https://www.omg.org/spec/EAI/1.0 (429)"
+      },
+      {
+        "id": "OMG EDOC 1.0",
+        "url": "https://www.omg.org/spec/EDOC/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG EDOC 1.0: Unable acces https://www.omg.org/spec/EDOC/1.0 (429)"
+      },
+      {
+        "id": "OMG EVNT 1.2",
+        "url": "https://www.omg.org/spec/EVNT/1.2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG EVNT 1.2: Unable acces https://www.omg.org/spec/EVNT/1.2 (429)"
+      },
+      {
+        "id": "OMG EVoT 2.0",
+        "url": "https://www.omg.org/spec/EVoT/2.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG EVoT 2.0: Unable acces https://www.omg.org/spec/EVoT/2.0 (429)"
+      },
+      {
+        "id": "OMG EXPRESS 1.1",
+        "url": "https://www.omg.org/spec/EXPRESS/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG EXPRESS 1.1: Unable acces https://www.omg.org/spec/EXPRESS/1.1 (429)"
+      },
+      {
+        "id": "OMG EXT 1.0",
+        "url": "https://www.omg.org/spec/EXT/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG EXT 1.0: Unable acces https://www.omg.org/spec/EXT/1.0 (429)"
+      },
+      {
+        "id": "OMG Essence 2.0 Beta2",
+        "url": "https://www.omg.org/spec/Essence/2.0/Beta2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG Essence 2.0 Beta2: Unable acces https://www.omg.org/spec/Essence/2.0/Beta2 (429)"
+      },
+      {
+        "id": "OMG FACE 1.0",
+        "url": "https://www.omg.org/spec/FACE/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG FACE 1.0: Unable acces https://www.omg.org/spec/FACE/1.0 (429)"
+      },
+      {
+        "id": "OMG FACEv2 1.0 Beta2",
+        "url": "https://www.omg.org/spec/FACEv2/1.0/Beta2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG FACEv2 1.0 Beta2: Unable acces https://www.omg.org/spec/FACEv2/1.0/Beta2 (429)"
+      },
+      {
+        "id": "OMG FIGI 1.3",
+        "url": "https://www.omg.org/spec/FIGI/1.3",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG FIGI 1.3: Unable acces https://www.omg.org/spec/FIGI/1.3 (429)"
+      },
+      {
+        "id": "OMG FSM4RTC 1.0",
+        "url": "https://www.omg.org/spec/FSM4RTC/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG FSM4RTC 1.0: Unable acces https://www.omg.org/spec/FSM4RTC/1.0 (429)"
+      },
+      {
+        "id": "OMG FT 1.0",
+        "url": "https://www.omg.org/spec/FT/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG FT 1.0: Unable acces https://www.omg.org/spec/FT/1.0 (429)"
+      },
+      {
+        "id": "OMG FTAM 1.0",
+        "url": "https://www.omg.org/spec/FTAM/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG FTAM 1.0: Unable acces https://www.omg.org/spec/FTAM/1.0 (429)"
+      },
+      {
+        "id": "OMG FTF 1.0",
+        "url": "https://www.omg.org/spec/FTF/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG FTF 1.0: Unable acces https://www.omg.org/spec/FTF/1.0 (429)"
+      },
+      {
+        "id": "OMG FUML 1.5",
+        "url": "https://www.omg.org/spec/FUML/1.5",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG FUML 1.5: Unable acces https://www.omg.org/spec/FUML/1.5 (429)"
+      },
+      {
+        "id": "OMG GDDI 1.0",
+        "url": "https://www.omg.org/spec/GDDI/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG GDDI 1.0: Unable acces https://www.omg.org/spec/GDDI/1.0 (429)"
+      },
+      {
+        "id": "OMG GEMS 1.7 Beta1",
+        "url": "https://www.omg.org/spec/GEMS/1.7/Beta1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG GEMS 1.7 Beta1: Unable acces https://www.omg.org/spec/GEMS/1.7/Beta1 (429)"
+      },
+      {
+        "id": "OMG GENE 1.1",
+        "url": "https://www.omg.org/spec/GENE/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG GENE 1.1: Unable acces https://www.omg.org/spec/GENE/1.1 (429)"
+      },
+      {
+        "id": "OMG HAL4RT 1.0 Beta1",
+        "url": "https://www.omg.org/spec/HAL4RT/1.0/Beta1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG HAL4RT 1.0 Beta1: Unable acces https://www.omg.org/spec/HAL4RT/1.0/Beta1 (429)"
+      },
+      {
+        "id": "OMG GMAPS 1.0",
+        "url": "https://www.omg.org/spec/GMAPS/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG GMAPS 1.0: Unable acces https://www.omg.org/spec/GMAPS/1.0 (429)"
+      },
+      {
+        "id": "OMG HDAIS 1.0",
+        "url": "https://www.omg.org/spec/HDAIS/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG HDAIS 1.0: Unable acces https://www.omg.org/spec/HDAIS/1.0 (429)"
+      },
+      {
+        "id": "OMG HUTN 1.0",
+        "url": "https://www.omg.org/spec/HUTN/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG HUTN 1.0: Unable acces https://www.omg.org/spec/HUTN/1.0 (429)"
+      },
+      {
+        "id": "OMG Hdata 1.0",
+        "url": "https://www.omg.org/spec/Hdata/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG Hdata 1.0: Unable acces https://www.omg.org/spec/Hdata/1.0 (429)"
+      },
+      {
+        "id": "OMG I2JAV 1.3",
+        "url": "https://www.omg.org/spec/I2JAV/1.3",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG I2JAV 1.3: Unable acces https://www.omg.org/spec/I2JAV/1.3 (429)"
+      },
+      {
+        "id": "OMG IDL 4.2",
+        "url": "https://www.omg.org/spec/IDL/4.2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG IDL 4.2: Unable acces https://www.omg.org/spec/IDL/4.2 (429)"
+      },
+      {
+        "id": "OMG IEPPV 1.0",
+        "url": "https://www.omg.org/spec/IEPPV/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG IEPPV 1.0: Unable acces https://www.omg.org/spec/IEPPV/1.0 (429)"
+      },
+      {
+        "id": "OMG IFML 1.0",
+        "url": "https://www.omg.org/spec/IFML/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG IFML 1.0: Unable acces https://www.omg.org/spec/IFML/1.0 (429)"
+      },
+      {
+        "id": "OMG ITFAC 1.0",
+        "url": "https://www.omg.org/spec/ITFAC/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG ITFAC 1.0: Unable acces https://www.omg.org/spec/ITFAC/1.0 (429)"
+      },
+      {
+        "id": "OMG IXS 1.0.1",
+        "url": "https://www.omg.org/spec/IXS/1.0.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG IXS 1.0.1: Unable acces https://www.omg.org/spec/IXS/1.0.1 (429)"
+      },
+      {
+        "id": "OMG ITPMF 1.0",
+        "url": "https://www.omg.org/spec/ITPMF/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG ITPMF 1.0: Unable acces https://www.omg.org/spec/ITPMF/1.0 (429)"
+      },
+      {
+        "id": "OMG JAV2I 1.4",
+        "url": "https://www.omg.org/spec/JAV2I/1.4",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG JAV2I 1.4: Unable acces https://www.omg.org/spec/JAV2I/1.4 (429)"
+      },
+      {
+        "id": "OMG KDM 1.4",
+        "url": "https://www.omg.org/spec/KDM/1.4",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG KDM 1.4: Unable acces https://www.omg.org/spec/KDM/1.4 (429)"
+      },
+      {
+        "id": "OMG KerML 1.0",
+        "url": "https://www.omg.org/spec/KerML/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG KerML 1.0: Unable acces https://www.omg.org/spec/KerML/1.0 (429)"
+      },
+      {
+        "id": "OMG LCC 1.2",
+        "url": "https://www.omg.org/spec/LCC/1.2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG LCC 1.2: Unable acces https://www.omg.org/spec/LCC/1.2 (429)"
+      },
+      {
+        "id": "OMG LECIS 1.0",
+        "url": "https://www.omg.org/spec/LECIS/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG LECIS 1.0: Unable acces https://www.omg.org/spec/LECIS/1.0 (429)"
+      },
+      {
+        "id": "OMG LEDG 1.0",
+        "url": "https://www.omg.org/spec/LEDG/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG LEDG 1.0: Unable acces https://www.omg.org/spec/LEDG/1.0 (429)"
+      },
+      {
+        "id": "OMG LFCYC 1.2",
+        "url": "https://www.omg.org/spec/LFCYC/1.2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG LFCYC 1.2: Unable acces https://www.omg.org/spec/LFCYC/1.2 (429)"
+      },
+      {
+        "id": "OMG LIC 1.0",
+        "url": "https://www.omg.org/spec/LIC/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG LIC 1.0: Unable acces https://www.omg.org/spec/LIC/1.0 (429)"
+      },
+      {
+        "id": "OMG LIS 1.0",
+        "url": "https://www.omg.org/spec/LIS/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG LIS 1.0: Unable acces https://www.omg.org/spec/LIS/1.0 (429)"
+      },
+      {
+        "id": "OMG LISP 1.0",
+        "url": "https://www.omg.org/spec/LISP/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG LISP 1.0: Unable acces https://www.omg.org/spec/LISP/1.0 (429)"
+      },
+      {
+        "id": "OMG LQS 1.0",
+        "url": "https://www.omg.org/spec/LQS/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG LQS 1.0: Unable acces https://www.omg.org/spec/LQS/1.0 (429)"
+      },
+      {
+        "id": "OMG LSAE 1.0",
+        "url": "https://www.omg.org/spec/LSAE/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG LSAE 1.0: Unable acces https://www.omg.org/spec/LSAE/1.0 (429)"
+      },
+      {
+        "id": "OMG LtLOAD 1.0",
+        "url": "https://www.omg.org/spec/LtLOAD/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG LtLOAD 1.0: Unable acces https://www.omg.org/spec/LtLOAD/1.0 (429)"
+      },
+      {
+        "id": "OMG LWFT 1.0",
+        "url": "https://www.omg.org/spec/LWFT/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG LWFT 1.0: Unable acces https://www.omg.org/spec/LWFT/1.0 (429)"
+      },
+      {
+        "id": "OMG LtLOG 1.1",
+        "url": "https://www.omg.org/spec/LtLOG/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG LtLOG 1.1: Unable acces https://www.omg.org/spec/LtLOG/1.1 (429)"
+      },
+      {
+        "id": "OMG LtSVC 1.0",
+        "url": "https://www.omg.org/spec/LtSVC/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG LtSVC 1.0: Unable acces https://www.omg.org/spec/LtSVC/1.0 (429)"
+      },
+      {
+        "id": "OMG MACSTR 1.0",
+        "url": "https://www.omg.org/spec/MACSTR/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG MACSTR 1.0: Unable acces https://www.omg.org/spec/MACSTR/1.0 (429)"
+      },
+      {
+        "id": "OMG MARTE 1.3",
+        "url": "https://www.omg.org/spec/MARTE/1.3",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG MARTE 1.3: Unable acces https://www.omg.org/spec/MARTE/1.3 (429)"
+      },
+      {
+        "id": "OMG MDMI 2.0 Beta2",
+        "url": "https://www.omg.org/spec/MDMI/2.0/Beta2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG MDMI 2.0 Beta2: Unable acces https://www.omg.org/spec/MDMI/2.0/Beta2 (429)"
+      },
+      {
+        "id": "OMG MED 1.0",
+        "url": "https://www.omg.org/spec/MED/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG MED 1.0: Unable acces https://www.omg.org/spec/MED/1.0 (429)"
+      },
+      {
+        "id": "OMG MIPS 1.0",
+        "url": "https://www.omg.org/spec/MIPS/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG MIPS 1.0: Unable acces https://www.omg.org/spec/MIPS/1.0 (429)"
+      },
+      {
+        "id": "OMG MEF 1.0",
+        "url": "https://www.omg.org/spec/MEF/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG MEF 1.0: Unable acces https://www.omg.org/spec/MEF/1.0 (429)"
+      },
+      {
+        "id": "OMG MOF 2.5.1",
+        "url": "https://www.omg.org/spec/MOF/2.5.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG MOF 2.5.1: Unable acces https://www.omg.org/spec/MOF/2.5.1 (429)"
+      },
+      {
+        "id": "OMG MOBFAC 1.0",
+        "url": "https://www.omg.org/spec/MOBFAC/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG MOBFAC 1.0: Unable acces https://www.omg.org/spec/MOBFAC/1.0 (429)"
+      },
+      {
+        "id": "OMG MOF2I 2.0",
+        "url": "https://www.omg.org/spec/MOF2I/2.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG MOF2I 2.0: Unable acces https://www.omg.org/spec/MOF2I/2.0 (429)"
+      },
+      {
+        "id": "OMG MOF2RDF 1.0",
+        "url": "https://www.omg.org/spec/MOF2RDF/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG MOF2RDF 1.0: Unable acces https://www.omg.org/spec/MOF2RDF/1.0 (429)"
+      },
+      {
+        "id": "OMG MOFFOL 2.0",
+        "url": "https://www.omg.org/spec/MOFFOL/2.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG MOFFOL 2.0: Unable acces https://www.omg.org/spec/MOFFOL/2.0 (429)"
+      },
+      {
+        "id": "OMG MOFM2T 1.0",
+        "url": "https://www.omg.org/spec/MOFM2T/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG MOFM2T 1.0: Unable acces https://www.omg.org/spec/MOFM2T/1.0 (429)"
+      },
+      {
+        "id": "OMG MOFVD 2.0",
+        "url": "https://www.omg.org/spec/MOFVD/2.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG MOFVD 2.0: Unable acces https://www.omg.org/spec/MOFVD/2.0 (429)"
+      },
+      {
+        "id": "OMG NAM 1.3",
+        "url": "https://www.omg.org/spec/NAM/1.3",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG NAM 1.3: Unable acces https://www.omg.org/spec/NAM/1.3 (429)"
+      },
+      {
+        "id": "OMG MPG 1.0",
+        "url": "https://www.omg.org/spec/MPG/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG MPG 1.0: Unable acces https://www.omg.org/spec/MPG/1.0 (429)"
+      },
+      {
+        "id": "OMG MVF 1.1",
+        "url": "https://www.omg.org/spec/MVF/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG MVF 1.1: Unable acces https://www.omg.org/spec/MVF/1.1 (429)"
+      },
+      {
+        "id": "OMG NEG 1.0",
+        "url": "https://www.omg.org/spec/NEG/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG NEG 1.0: Unable acces https://www.omg.org/spec/NEG/1.0 (429)"
+      },
+      {
+        "id": "OMG NOT 1.1",
+        "url": "https://www.omg.org/spec/NOT/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG NOT 1.1: Unable acces https://www.omg.org/spec/NOT/1.1 (429)"
+      },
+      {
+        "id": "OMG OARIS 3.0 Beta2",
+        "url": "https://www.omg.org/spec/OARIS/3.0/Beta2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG OARIS 3.0 Beta2: Unable acces https://www.omg.org/spec/OARIS/3.0/Beta2 (429)"
+      },
+      {
+        "id": "OMG NOTJMS 1.0",
+        "url": "https://www.omg.org/spec/NOTJMS/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG NOTJMS 1.0: Unable acces https://www.omg.org/spec/NOTJMS/1.0 (429)"
+      },
+      {
+        "id": "OMG OCL 2.4",
+        "url": "https://www.omg.org/spec/OCL/2.4",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG OCL 2.4: Unable acces https://www.omg.org/spec/OCL/2.4 (429)"
+      },
+      {
+        "id": "OMG ODM 1.1",
+        "url": "https://www.omg.org/spec/ODM/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG ODM 1.1: Unable acces https://www.omg.org/spec/ODM/1.1 (429)"
+      },
+      {
+        "id": "OMG OTS 1.1",
+        "url": "https://www.omg.org/spec/OTS/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG OTS 1.1: Unable acces https://www.omg.org/spec/OTS/1.1 (429)"
+      },
+      {
+        "id": "OMG ONUP 1.0",
+        "url": "https://www.omg.org/spec/ONUP/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG ONUP 1.0: Unable acces https://www.omg.org/spec/ONUP/1.0 (429)"
+      },
+      {
+        "id": "OMG PARTY 1.0",
+        "url": "https://www.omg.org/spec/PARTY/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG PARTY 1.0: Unable acces https://www.omg.org/spec/PARTY/1.0 (429)"
+      },
+      {
+        "id": "OMG PC 1.0",
+        "url": "https://www.omg.org/spec/PC/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG PC 1.0: Unable acces https://www.omg.org/spec/PC/1.0 (429)"
+      },
+      {
+        "id": "OMG PDME 1.3",
+        "url": "https://www.omg.org/spec/PDME/1.3",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG PDME 1.3: Unable acces https://www.omg.org/spec/PDME/1.3 (429)"
+      },
+      {
+        "id": "OMG PIDS 1.1",
+        "url": "https://www.omg.org/spec/PIDS/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG PIDS 1.1: Unable acces https://www.omg.org/spec/PIDS/1.1 (429)"
+      },
+      {
+        "id": "OMG PKI 1.0",
+        "url": "https://www.omg.org/spec/PKI/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG PKI 1.0: Unable acces https://www.omg.org/spec/PKI/1.0 (429)"
+      },
+      {
+        "id": "OMG PL1 1.0",
+        "url": "https://www.omg.org/spec/PL1/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG PL1 1.0: Unable acces https://www.omg.org/spec/PL1/1.0 (429)"
+      },
+      {
+        "id": "OMG PLM 2.1",
+        "url": "https://www.omg.org/spec/PLM/2.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG PLM 2.1: Unable acces https://www.omg.org/spec/PLM/2.1 (429)"
+      },
+      {
+        "id": "OMG PPMN 1.0",
+        "url": "https://www.omg.org/spec/PPMN/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG PPMN 1.0: Unable acces https://www.omg.org/spec/PPMN/1.0 (429)"
+      },
+      {
+        "id": "OMG PROP 1.0",
+        "url": "https://www.omg.org/spec/PROP/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG PROP 1.0: Unable acces https://www.omg.org/spec/PROP/1.0 (429)"
+      },
+      {
+        "id": "OMG PRR 1.0",
+        "url": "https://www.omg.org/spec/PRR/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG PRR 1.0: Unable acces https://www.omg.org/spec/PRR/1.0 (429)"
+      },
+      {
+        "id": "OMG PSCS 1.2",
+        "url": "https://www.omg.org/spec/PSCS/1.2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG PSCS 1.2: Unable acces https://www.omg.org/spec/PSCS/1.2 (429)"
+      },
+      {
+        "id": "OMG PSS 2.0",
+        "url": "https://www.omg.org/spec/PSS/2.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG PSS 2.0: Unable acces https://www.omg.org/spec/PSS/2.0 (429)"
+      },
+      {
+        "id": "OMG PSSM 1.0",
+        "url": "https://www.omg.org/spec/PSSM/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG PSSM 1.0: Unable acces https://www.omg.org/spec/PSSM/1.0 (429)"
+      },
+      {
+        "id": "OMG PSUM 1.0",
+        "url": "https://www.omg.org/spec/PSUM/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG PSUM 1.0: Unable acces https://www.omg.org/spec/PSUM/1.0 (429)"
+      },
+      {
+        "id": "OMG PYTH 1.2",
+        "url": "https://www.omg.org/spec/PYTH/1.2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG PYTH 1.2: Unable acces https://www.omg.org/spec/PYTH/1.2 (429)"
+      },
+      {
+        "id": "OMG QFTP 1.1",
+        "url": "https://www.omg.org/spec/QFTP/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG QFTP 1.1: Unable acces https://www.omg.org/spec/QFTP/1.1 (429)"
+      },
+      {
+        "id": "OMG QOSCCM 1.1",
+        "url": "https://www.omg.org/spec/QOSCCM/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG QOSCCM 1.1: Unable acces https://www.omg.org/spec/QOSCCM/1.1 (429)"
+      },
+      {
+        "id": "OMG QVT 1.3",
+        "url": "https://www.omg.org/spec/QVT/1.3",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG QVT 1.3: Unable acces https://www.omg.org/spec/QVT/1.3 (429)"
+      },
+      {
+        "id": "OMG QUER 1.0",
+        "url": "https://www.omg.org/spec/QUER/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG QUER 1.0: Unable acces https://www.omg.org/spec/QUER/1.0 (429)"
+      },
+      {
+        "id": "OMG RAD 1.0",
+        "url": "https://www.omg.org/spec/RAD/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG RAD 1.0: Unable acces https://www.omg.org/spec/RAD/1.0 (429)"
+      },
+      {
+        "id": "OMG RAAML 1.2 Beta1",
+        "url": "https://www.omg.org/spec/RAAML/1.2/Beta1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG RAAML 1.2 Beta1: Unable acces https://www.omg.org/spec/RAAML/1.2/Beta1 (429)"
+      },
+      {
+        "id": "OMG RAS 2.2",
+        "url": "https://www.omg.org/spec/RAS/2.2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG RAS 2.2: Unable acces https://www.omg.org/spec/RAS/2.2 (429)"
+      },
+      {
+        "id": "OMG RCLM 1.2",
+        "url": "https://www.omg.org/spec/RCLM/1.2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG RCLM 1.2: Unable acces https://www.omg.org/spec/RCLM/1.2 (429)"
+      },
+      {
+        "id": "OMG REL 1.0",
+        "url": "https://www.omg.org/spec/REL/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG REL 1.0: Unable acces https://www.omg.org/spec/REL/1.0 (429)"
+      },
+      {
+        "id": "OMG RFLEC 1.0",
+        "url": "https://www.omg.org/spec/RFLEC/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG RFLEC 1.0: Unable acces https://www.omg.org/spec/RFLEC/1.0 (429)"
+      },
+      {
+        "id": "OMG RLS 1.1",
+        "url": "https://www.omg.org/spec/RLS/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG RLS 1.1: Unable acces https://www.omg.org/spec/RLS/1.1 (429)"
+      },
+      {
+        "id": "OMG RLUS 1.0.1",
+        "url": "https://www.omg.org/spec/RLUS/1.0.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG RLUS 1.0.1: Unable acces https://www.omg.org/spec/RLUS/1.0.1 (429)"
+      },
+      {
+        "id": "OMG RMS 1.0",
+        "url": "https://www.omg.org/spec/RMS/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG RMS 1.0: Unable acces https://www.omg.org/spec/RMS/1.0 (429)"
+      },
+      {
+        "id": "OMG ROSO 1.1",
+        "url": "https://www.omg.org/spec/ROSO/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG ROSO 1.1: Unable acces https://www.omg.org/spec/ROSO/1.1 (429)"
+      },
+      {
+        "id": "OMG RTC 1.1",
+        "url": "https://www.omg.org/spec/RTC/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG RTC 1.1: Unable acces https://www.omg.org/spec/RTC/1.1 (429)"
+      },
+      {
+        "id": "OMG ReqIF 1.2",
+        "url": "https://www.omg.org/spec/ReqIF/1.2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG ReqIF 1.2: Unable acces https://www.omg.org/spec/ReqIF/1.2 (429)"
+      },
+      {
+        "id": "OMG RT 1.2",
+        "url": "https://www.omg.org/spec/RT/1.2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG RT 1.2: Unable acces https://www.omg.org/spec/RT/1.2 (429)"
+      },
+      {
+        "id": "OMG RoIS 2.0",
+        "url": "https://www.omg.org/spec/RoIS/2.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG RoIS 2.0: Unable acces https://www.omg.org/spec/RoIS/2.0 (429)"
+      },
+      {
+        "id": "OMG SACM 2.4 Beta1",
+        "url": "https://www.omg.org/spec/SACM/2.4/Beta1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SACM 2.4 Beta1: Unable acces https://www.omg.org/spec/SACM/2.4/Beta1 (429)"
+      },
+      {
+        "id": "OMG SBVR 1.5",
+        "url": "https://www.omg.org/spec/SBVR/1.5",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SBVR 1.5: Unable acces https://www.omg.org/spec/SBVR/1.5 (429)"
+      },
+      {
+        "id": "OMG SBRM 1.0 Beta1",
+        "url": "https://www.omg.org/spec/SBRM/1.0/Beta1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SBRM 1.0 Beta1: Unable acces https://www.omg.org/spec/SBRM/1.0/Beta1 (429)"
+      },
+      {
+        "id": "OMG SCCP 1.0",
+        "url": "https://www.omg.org/spec/SCCP/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SCCP 1.0: Unable acces https://www.omg.org/spec/SCCP/1.0 (429)"
+      },
+      {
+        "id": "OMG SCE 1.0",
+        "url": "https://www.omg.org/spec/SCE/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SCE 1.0: Unable acces https://www.omg.org/spec/SCE/1.0 (429)"
+      },
+      {
+        "id": "OMG SDMN 1.0",
+        "url": "https://www.omg.org/spec/SDMN/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SDMN 1.0: Unable acces https://www.omg.org/spec/SDMN/1.0 (429)"
+      },
+      {
+        "id": "OMG SDO 1.1",
+        "url": "https://www.omg.org/spec/SDO/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SDO 1.1: Unable acces https://www.omg.org/spec/SDO/1.1 (429)"
+      },
+      {
+        "id": "OMG SCRPT 1.1",
+        "url": "https://www.omg.org/spec/SCRPT/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SCRPT 1.1: Unable acces https://www.omg.org/spec/SCRPT/1.1 (429)"
+      },
+      {
+        "id": "OMG SEC 1.8",
+        "url": "https://www.omg.org/spec/SEC/1.8",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SEC 1.8: Unable acces https://www.omg.org/spec/SEC/1.8 (429)"
+      },
+      {
+        "id": "OMG SDRP 1.0",
+        "url": "https://www.omg.org/spec/SDRP/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SDRP 1.0: Unable acces https://www.omg.org/spec/SDRP/1.0 (429)"
+      },
+      {
+        "id": "OMG SENSR 1.0",
+        "url": "https://www.omg.org/spec/SENSR/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SENSR 1.0: Unable acces https://www.omg.org/spec/SENSR/1.0 (429)"
+      },
+      {
+        "id": "OMG SFPM 1.0",
+        "url": "https://www.omg.org/spec/SFPM/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SFPM 1.0: Unable acces https://www.omg.org/spec/SFPM/1.0 (429)"
+      },
+      {
+        "id": "OMG SMART 1.0",
+        "url": "https://www.omg.org/spec/SMART/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SMART 1.0: Unable acces https://www.omg.org/spec/SMART/1.0 (429)"
+      },
+      {
+        "id": "OMG SMOF 1.0",
+        "url": "https://www.omg.org/spec/SMOF/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SMOF 1.0: Unable acces https://www.omg.org/spec/SMOF/1.0 (429)"
+      },
+      {
+        "id": "OMG SMM 1.2",
+        "url": "https://www.omg.org/spec/SMM/1.2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SMM 1.2: Unable acces https://www.omg.org/spec/SMM/1.2 (429)"
+      },
+      {
+        "id": "OMG SNP 1.0",
+        "url": "https://www.omg.org/spec/SNP/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SNP 1.0: Unable acces https://www.omg.org/spec/SNP/1.0 (429)"
+      },
+      {
+        "id": "OMG SOLM 1.2",
+        "url": "https://www.omg.org/spec/SOLM/1.2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SOLM 1.2: Unable acces https://www.omg.org/spec/SOLM/1.2 (429)"
+      },
+      {
+        "id": "OMG SOPES 1.0",
+        "url": "https://www.omg.org/spec/SOPES/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SOPES 1.0: Unable acces https://www.omg.org/spec/SOPES/1.0 (429)"
+      },
+      {
+        "id": "OMG SPECTRA 1.0 Beta1",
+        "url": "https://www.omg.org/spec/SPECTRA/1.0/Beta1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SPECTRA 1.0 Beta1: Unable acces https://www.omg.org/spec/SPECTRA/1.0/Beta1 (429)"
+      },
+      {
+        "id": "OMG SPDX 3.0",
+        "url": "https://www.omg.org/spec/SPDX/3.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SPDX 3.0: Unable acces https://www.omg.org/spec/SPDX/3.0 (429)"
+      },
+      {
+        "id": "OMG SPEM 2.0",
+        "url": "https://www.omg.org/spec/SPEM/2.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SPEM 2.0: Unable acces https://www.omg.org/spec/SPEM/2.0 (429)"
+      },
+      {
+        "id": "OMG SPMS 1.4",
+        "url": "https://www.omg.org/spec/SPMS/1.4",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SPMS 1.4: Unable acces https://www.omg.org/spec/SPMS/1.4 (429)"
+      },
+      {
+        "id": "OMG ST 1.0",
+        "url": "https://www.omg.org/spec/ST/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG ST 1.0: Unable acces https://www.omg.org/spec/ST/1.0 (429)"
+      },
+      {
+        "id": "OMG SPTP 1.1",
+        "url": "https://www.omg.org/spec/SPTP/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SPTP 1.1: Unable acces https://www.omg.org/spec/SPTP/1.1 (429)"
+      },
+      {
+        "id": "OMG STI 1.0",
+        "url": "https://www.omg.org/spec/STI/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG STI 1.0: Unable acces https://www.omg.org/spec/STI/1.0 (429)"
+      },
+      {
+        "id": "OMG SURV 1.0",
+        "url": "https://www.omg.org/spec/SURV/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SURV 1.0: Unable acces https://www.omg.org/spec/SURV/1.0 (429)"
+      },
+      {
+        "id": "OMG SoCP 1.0.1",
+        "url": "https://www.omg.org/spec/SoCP/1.0.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SoCP 1.0.1: Unable acces https://www.omg.org/spec/SoCP/1.0.1 (429)"
+      },
+      {
+        "id": "OMG ServD 1.0",
+        "url": "https://www.omg.org/spec/ServD/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG ServD 1.0: Unable acces https://www.omg.org/spec/ServD/1.0 (429)"
+      },
+      {
+        "id": "OMG SoaML 1.0.1",
+        "url": "https://www.omg.org/spec/SoaML/1.0.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SoaML 1.0.1: Unable acces https://www.omg.org/spec/SoaML/1.0.1 (429)"
+      },
+      {
+        "id": "OMG SyM 1.0",
+        "url": "https://www.omg.org/spec/SyM/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SyM 1.0: Unable acces https://www.omg.org/spec/SyM/1.0 (429)"
+      },
+      {
+        "id": "OMG SysML 2.0",
+        "url": "https://www.omg.org/spec/SysML/2.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SysML 2.0: Unable acces https://www.omg.org/spec/SysML/2.0 (429)"
+      },
+      {
+        "id": "OMG SysPhS 1.1",
+        "url": "https://www.omg.org/spec/SysPhS/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SysPhS 1.1: Unable acces https://www.omg.org/spec/SysPhS/1.1 (429)"
+      },
+      {
+        "id": "OMG SystemsModelingAPI 1.0",
+        "url": "https://www.omg.org/spec/SystemsModelingAPI/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG SystemsModelingAPI 1.0: Unable acces https://www.omg.org/spec/SystemsModelingAPI/1.0 (429)"
+      },
+      {
+        "id": "OMG TCI 1.0",
+        "url": "https://www.omg.org/spec/TCI/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG TCI 1.0: Unable acces https://www.omg.org/spec/TCI/1.0 (429)"
+      },
+      {
+        "id": "OMG TEX 1.1",
+        "url": "https://www.omg.org/spec/TEX/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG TEX 1.1: Unable acces https://www.omg.org/spec/TEX/1.1 (429)"
+      },
+      {
+        "id": "OMG TDAI 1.1 Beta1",
+        "url": "https://www.omg.org/spec/TDAI/1.1/Beta1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG TDAI 1.1 Beta1: Unable acces https://www.omg.org/spec/TDAI/1.1/Beta1 (429)"
+      },
+      {
+        "id": "OMG TIME 1.1",
+        "url": "https://www.omg.org/spec/TIME/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG TIME 1.1: Unable acces https://www.omg.org/spec/TIME/1.1 (429)"
+      },
+      {
+        "id": "OMG TLOG 1.1.2",
+        "url": "https://www.omg.org/spec/TLOG/1.1.2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG TLOG 1.1.2: Unable acces https://www.omg.org/spec/TLOG/1.1.2 (429)"
+      },
+      {
+        "id": "OMG TOIF 1.3",
+        "url": "https://www.omg.org/spec/TOIF/1.3",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG TOIF 1.3: Unable acces https://www.omg.org/spec/TOIF/1.3 (429)"
+      },
+      {
+        "id": "OMG TMN 1.0",
+        "url": "https://www.omg.org/spec/TMN/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG TMN 1.0: Unable acces https://www.omg.org/spec/TMN/1.0 (429)"
+      },
+      {
+        "id": "OMG TRADE 1.0",
+        "url": "https://www.omg.org/spec/TRADE/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG TRADE 1.0: Unable acces https://www.omg.org/spec/TRADE/1.0 (429)"
+      },
+      {
+        "id": "OMG TRANS 1.4",
+        "url": "https://www.omg.org/spec/TRANS/1.4",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG TRANS 1.4: Unable acces https://www.omg.org/spec/TRANS/1.4 (429)"
+      },
+      {
+        "id": "OMG TSKSES 1.0",
+        "url": "https://www.omg.org/spec/TSKSES/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG TSKSES 1.0: Unable acces https://www.omg.org/spec/TSKSES/1.0 (429)"
+      },
+      {
+        "id": "OMG TSAS 1.0",
+        "url": "https://www.omg.org/spec/TSAS/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG TSAS 1.0: Unable acces https://www.omg.org/spec/TSAS/1.0 (429)"
+      },
+      {
+        "id": "OMG TelcoML 1.0",
+        "url": "https://www.omg.org/spec/TelcoML/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG TelcoML 1.0: Unable acces https://www.omg.org/spec/TelcoML/1.0 (429)"
+      },
+      {
+        "id": "OMG TestIF 1.0",
+        "url": "https://www.omg.org/spec/TestIF/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG TestIF 1.0: Unable acces https://www.omg.org/spec/TestIF/1.0 (429)"
+      },
+      {
+        "id": "OMG UAF 1.3",
+        "url": "https://www.omg.org/spec/UAF/1.3",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG UAF 1.3: Unable acces https://www.omg.org/spec/UAF/1.3 (429)"
+      },
+      {
+        "id": "OMG UCM 1.3",
+        "url": "https://www.omg.org/spec/UCM/1.3",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG UCM 1.3: Unable acces https://www.omg.org/spec/UCM/1.3 (429)"
+      },
+      {
+        "id": "OMG UML 2.5.1",
+        "url": "https://www.omg.org/spec/UML/2.5.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG UML 2.5.1: Unable acces https://www.omg.org/spec/UML/2.5.1 (429)"
+      },
+      {
+        "id": "OMG UMLDI 1.0",
+        "url": "https://www.omg.org/spec/UMLDI/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG UMLDI 1.0: Unable acces https://www.omg.org/spec/UMLDI/1.0 (429)"
+      },
+      {
+        "id": "OMG UMS 2.0.1",
+        "url": "https://www.omg.org/spec/UMS/2.0.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG UMS 2.0.1: Unable acces https://www.omg.org/spec/UMS/2.0.1 (429)"
+      },
+      {
+        "id": "OMG UPDM 2.1.1",
+        "url": "https://www.omg.org/spec/UPDM/2.1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG UPDM 2.1.1: Unable acces https://www.omg.org/spec/UPDM/2.1.1 (429)"
+      },
+      {
+        "id": "OMG UPOS 1.16.1",
+        "url": "https://www.omg.org/spec/UPOS/1.16.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG UPOS 1.16.1: Unable acces https://www.omg.org/spec/UPOS/1.16.1 (429)"
+      },
+      {
+        "id": "OMG UPR 1.0",
+        "url": "https://www.omg.org/spec/UPR/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG UPR 1.0: Unable acces https://www.omg.org/spec/UPR/1.0 (429)"
+      },
+      {
+        "id": "OMG UTP2 2.3 Beta1",
+        "url": "https://www.omg.org/spec/UTP2/2.3/Beta1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG UTP2 2.3 Beta1: Unable acces https://www.omg.org/spec/UTP2/2.3/Beta1 (429)"
+      },
+      {
+        "id": "OMG VDML 1.1",
+        "url": "https://www.omg.org/spec/VDML/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG VDML 1.1: Unable acces https://www.omg.org/spec/VDML/1.1 (429)"
+      },
+      {
+        "id": "OMG VIDEOANALYTICS 1.0",
+        "url": "https://www.omg.org/spec/VIDEOANALYTICS/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG VIDEOANALYTICS 1.0: Unable acces https://www.omg.org/spec/VIDEOANALYTICS/1.0 (429)"
+      },
+      {
+        "id": "OMG VOICP 1.0",
+        "url": "https://www.omg.org/spec/VOICP/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG VOICP 1.0: Unable acces https://www.omg.org/spec/VOICP/1.0 (429)"
+      },
+      {
+        "id": "OMG VSIPL 1.5",
+        "url": "https://www.omg.org/spec/VSIPL/1.5",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG VSIPL 1.5: Unable acces https://www.omg.org/spec/VSIPL/1.5 (429)"
+      },
+      {
+        "id": "OMG WfMF 1.2",
+        "url": "https://www.omg.org/spec/WfMF/1.2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG WfMF 1.2: Unable acces https://www.omg.org/spec/WfMF/1.2 (429)"
+      },
+      {
+        "id": "OMG WSDL2C 1.0",
+        "url": "https://www.omg.org/spec/WSDL2C/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG WSDL2C 1.0: Unable acces https://www.omg.org/spec/WSDL2C/1.0 (429)"
+      },
+      {
+        "id": "OMG WATM 1.2",
+        "url": "https://www.omg.org/spec/WATM/1.2",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG WATM 1.2: Unable acces https://www.omg.org/spec/WATM/1.2 (429)"
+      },
+      {
+        "id": "OMG XMI 2.5.1",
+        "url": "https://www.omg.org/spec/XMI/2.5.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG XMI 2.5.1: Unable acces https://www.omg.org/spec/XMI/2.5.1 (429)"
+      },
+      {
+        "id": "OMG XML 1.1",
+        "url": "https://www.omg.org/spec/XML/1.1",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG XML 1.1: Unable acces https://www.omg.org/spec/XML/1.1 (429)"
+      },
+      {
+        "id": "OMG XUSP 1.0",
+        "url": "https://www.omg.org/spec/XUSP/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG XUSP 1.0: Unable acces https://www.omg.org/spec/XUSP/1.0 (429)"
+      },
+      {
+        "id": "OMG XTCE 1.3",
+        "url": "https://www.omg.org/spec/XTCE/1.3",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG XTCE 1.3: Unable acces https://www.omg.org/spec/XTCE/1.3 (429)"
+      },
+      {
+        "id": "OMG ZIOP 1.0",
+        "url": "https://www.omg.org/spec/ZIOP/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG ZIOP 1.0: Unable acces https://www.omg.org/spec/ZIOP/1.0 (429)"
+      },
+      {
+        "id": "OMG smartant 1.0",
+        "url": "https://www.omg.org/spec/smartant/1.0",
+        "phase": "fetch",
+        "error": "UpstreamError",
+        "message": "OMG smartant 1.0: Unable acces https://www.omg.org/spec/smartant/1.0 (429)"
+      }
+    ],
+    "unindexed": [],
+    "pruned": [],
+    "collisions": []
+  },
+  "lists_truncated": [],
+  "started_at": "2026-12-25T19:29:52+00:00",
+  "finished_at": "2026-12-25T19:35:08+00:00",
+  "duration_seconds": 315.968,
+  "version": 1,
+  "dataset": "omg",
+  "repository": "relaton/relaton-data-omg",
+  "run_id": "51836562654",
+  "source_revision": "974c9f1150055008f0ff58e287808d2a50352acd",
+  "options": {
+    "output": ".",
+    "limit": null,
+    "resume": false,
+    "skip_existing": false,
+    "force": false,
+    "prune": false,
+    "workers": 4,
+    "delay": 0.5,
+    "rows_file": null,
+    "since": null,
+    "index_name": null,
+    "no_index": false,
+    "dry_run": false,
+    "extra": {},
+    "positionals": []
+  },
+  "http": {
+    "requests": 245,
+    "retries": 3,
+    "throttled": 3
+  },
+  "pacing": {
+    "gap": 0.5,
+    "requests": 245,
+    "slept": 80.49,
+    "throttle_rounds": 0,
+    "throttled": 3,
+    "gave_up": false
+  }
+}
