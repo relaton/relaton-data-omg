@@ -1,6 +1,11 @@
 ---
 - :id:
     _type: pubid:omg:specification
+    acronym: ADA
+    version: '1.3'
+  :file: data/ada-1.3.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: AEP
     version: '1.0'
   :file: data/aep-1.0.yaml
@@ -11,9 +16,29 @@
   :file: data/afp-1.0.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: ALF
+    version: '1.1'
+  :file: data/alf-1.1.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: ALMAS
+    version: 1.5 beta
+  :file: data/almas-1.5-beta1.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: AMI4CCM
+    version: '1.1'
+  :file: data/ami4ccm-1.1.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: AML
     version: '1.0'
   :file: data/aml-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: AMSM
+    version: '1.1'
+  :file: data/amsm-1.1.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: API4KP
@@ -34,6 +59,11 @@
     acronym: ASCPEM
     version: '1.0'
   :file: data/ascpem-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: ASCQM
+    version: '1.1'
+  :file: data/ascqm-1.1.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: ASCRM
@@ -81,6 +111,21 @@
   :file: data/avstr-1.0.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: BACM
+    version: 1.2 beta
+  :file: data/bacm-1.2-beta1.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: BKPMN
+    version: 1.0 beta
+  :file: data/bkpmn-1.0-beta1.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: BMM
+    version: '1.3'
+  :file: data/bmm-1.3.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: BPDM
     version: '1.0'
   :file: data/bpdm-1.0.yaml
@@ -89,6 +134,11 @@
     acronym: BPMM
     version: '1.0'
   :file: data/bpmm-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: BPMN
+    version: 2.0.2
+  :file: data/bpmn-2.0.2.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: BPMNProfile
@@ -106,9 +156,34 @@
   :file: data/bsa-1.0.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: C2INAV
+    version: '1.3'
+  :file: data/c2inav-1.3.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: C2MS
+    version: 1.2.1
+  :file: data/c2ms-1.2.1.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: C2WSDL
+    version: 1.2.1
+  :file: data/c2wsdl-1.2.1.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: CAD
+    version: '1.2'
+  :file: data/cad-1.2.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: CCCMP
     version: '1.0'
   :file: data/cccmp-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: CCM
+    version: '4.0'
+  :file: data/ccm-4.0.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: CCMP
@@ -119,6 +194,11 @@
     acronym: CDSS
     version: '1.0'
   :file: data/cdss-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: CMMN
+    version: '1.1'
+  :file: data/cmmn-1.1.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: COAS
@@ -136,9 +216,19 @@
   :file: data/coll-1.0.1.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: Commons
+    version: '1.3'
+  :file: data/commons-1.3.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: CONC
     version: '1.0'
   :file: data/conc-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: CORBA
+    version: '3.4'
+  :file: data/corba-3.4.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: CORBABINDING
@@ -156,9 +246,29 @@
   :file: data/corp-1.0.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: CPP
+    version: '1.3'
+  :file: data/cpp-1.3.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: CPP11
+    version: '1.7'
+  :file: data/cpp11-1.7.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: CSAR
     version: '1.0'
   :file: data/csar-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: CSRM
+    version: '1.1'
+  :file: data/csrm-1.1.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: CTS2
+    version: '1.2'
+  :file: data/cts2-1.2.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: CURR
@@ -176,9 +286,34 @@
   :file: data/daf-1.0.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: DAIS
+    version: '1.1'
+  :file: data/dais-1.1.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: DD
+    version: '1.1'
+  :file: data/dd-1.1.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: DDS
+    version: '1.4'
+  :file: data/dds-1.4.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: DDS4CCM
+    version: '1.1'
+  :file: data/dds4ccm-1.1.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: DEPL
     version: '4.0'
   :file: data/depl-4.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: DMN
+    version: 1.7 beta
+  :file: data/dmn-1.7-beta1.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: DOL
@@ -191,9 +326,19 @@
   :file: data/dpp-1.0.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: DPROD
+    version: 1.0 beta 2
+  :file: data/dprod-1.0-beta2.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: DRAPI
     version: '1.0'
   :file: data/drapi-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: DSS
+    version: '2.0'
+  :file: data/dss-2.0.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: DTV
@@ -211,6 +356,26 @@
   :file: data/edoc-1.0.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: Essence
+    version: 2.0 beta 2
+  :file: data/essence-2.0-beta2.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: EVNT
+    version: '1.2'
+  :file: data/evnt-1.2.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: EVoT
+    version: '2.0'
+  :file: data/evot-2.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: EXPRESS
+    version: '1.1'
+  :file: data/express-1.1.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: EXT
     version: '1.0'
   :file: data/ext-1.0.yaml
@@ -219,6 +384,16 @@
     acronym: FACE
     version: '1.0'
   :file: data/face-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: FACEv2
+    version: 1.0 beta 2
+  :file: data/facev2-1.0-beta2.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: FIGI
+    version: '1.3'
+  :file: data/figi-1.3.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: FSM4RTC
@@ -241,14 +416,34 @@
   :file: data/ftf-1.0.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: FUML
+    version: '1.5'
+  :file: data/fuml-1.5.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: GDDI
     version: '1.0'
   :file: data/gddi-1.0.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: GEMS
+    version: 1.7 beta
+  :file: data/gems-1.7-beta1.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: GENE
+    version: '1.1'
+  :file: data/gene-1.1.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: GMAPS
     version: '1.0'
   :file: data/gmaps-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: HAL4RT
+    version: 1.0 beta
+  :file: data/hal4rt-1.0-beta1.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: HDAIS
@@ -264,6 +459,16 @@
     acronym: HUTN
     version: '1.0'
   :file: data/hutn-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: I2JAV
+    version: '1.3'
+  :file: data/i2jav-1.3.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: IDL
+    version: '4.2'
+  :file: data/idl-4.2.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: IEPPV
@@ -291,9 +496,24 @@
   :file: data/ixs-1.0.1.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: JAV2I
+    version: '1.4'
+  :file: data/jav2i-1.4.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: KDM
+    version: '1.4'
+  :file: data/kdm-1.4.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: KerML
     version: '1.0'
   :file: data/kerml-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: LCC
+    version: '1.2'
+  :file: data/lcc-1.2.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: LECIS
@@ -304,6 +524,11 @@
     acronym: LEDG
     version: '1.0'
   :file: data/ledg-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: LFCYC
+    version: '1.2'
+  :file: data/lfcyc-1.2.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: LIC
@@ -336,6 +561,11 @@
   :file: data/ltload-1.0.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: LtLOG
+    version: '1.1'
+  :file: data/ltlog-1.1.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: LtSVC
     version: '1.0'
   :file: data/ltsvc-1.0.yaml
@@ -349,6 +579,16 @@
     acronym: MACSTR
     version: '1.0'
   :file: data/macstr-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: MARTE
+    version: '1.3'
+  :file: data/marte-1.3.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: MDMI
+    version: 2.0 beta 2
+  :file: data/mdmi-2.0-beta2.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: MED
@@ -369,6 +609,11 @@
     acronym: MOBFAC
     version: '1.0'
   :file: data/mobfac-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: MOF
+    version: 2.5.1
+  :file: data/mof-2.5.1.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: MOF2I
@@ -401,9 +646,24 @@
   :file: data/mpg-1.0.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: MVF
+    version: '1.1'
+  :file: data/mvf-1.1.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: NAM
+    version: '1.3'
+  :file: data/nam-1.3.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: NEG
     version: '1.0'
   :file: data/neg-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: NOT
+    version: '1.1'
+  :file: data/not-1.1.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: NOTJMS
@@ -411,9 +671,29 @@
   :file: data/notjms-1.0.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: OARIS
+    version: 3.0 beta 2
+  :file: data/oaris-3.0-beta2.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: OCL
+    version: '2.4'
+  :file: data/ocl-2.4.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: ODM
+    version: '1.1'
+  :file: data/odm-1.1.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: ONUP
     version: '1.0'
   :file: data/onup-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: OTS
+    version: '1.1'
+  :file: data/ots-1.1.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: PARTY
@@ -431,6 +711,11 @@
   :file: data/pdme-1.3.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: PIDS
+    version: '1.1'
+  :file: data/pids-1.1.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: PKI
     version: '1.0'
   :file: data/pki-1.0.yaml
@@ -439,6 +724,11 @@
     acronym: PL1
     version: '1.0'
   :file: data/pl1-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: PLM
+    version: '2.1'
+  :file: data/plm-2.1.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: PPMN
@@ -456,6 +746,16 @@
   :file: data/prr-1.0.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: PSCS
+    version: '1.2'
+  :file: data/pscs-1.2.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: PSS
+    version: '2.0'
+  :file: data/pss-2.0.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: PSSM
     version: '1.0'
   :file: data/pssm-1.0.yaml
@@ -464,6 +764,16 @@
     acronym: PSUM
     version: '1.0'
   :file: data/psum-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: PYTH
+    version: '1.2'
+  :file: data/pyth-1.2.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: QFTP
+    version: '1.1'
+  :file: data/qftp-1.1.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: QOSCCM
@@ -476,6 +786,16 @@
   :file: data/quer-1.0.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: QVT
+    version: '1.3'
+  :file: data/qvt-1.3.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: RAAML
+    version: 1.2 beta
+  :file: data/raaml-1.2-beta1.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: RAD
     version: '1.0'
   :file: data/rad-1.0.yaml
@@ -486,14 +806,29 @@
   :file: data/ras-2.2.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: RCLM
+    version: '1.2'
+  :file: data/rclm-1.2.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: REL
     version: '1.0'
   :file: data/rel-1.0.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: ReqIF
+    version: '1.2'
+  :file: data/reqif-1.2.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: RFLEC
     version: '1.0'
   :file: data/rflec-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: RLS
+    version: '1.1'
+  :file: data/rls-1.1.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: RLUS
@@ -506,9 +841,39 @@
   :file: data/rms-1.0.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: RoIS
+    version: '2.0'
+  :file: data/rois-2.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: ROSO
+    version: '1.1'
+  :file: data/roso-1.1.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: RT
     version: '1.2'
   :file: data/rt-1.2.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: RTC
+    version: '1.1'
+  :file: data/rtc-1.1.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: SACM
+    version: 2.4 beta
+  :file: data/sacm-2.4-beta1.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: SBRM
+    version: 1.0 beta
+  :file: data/sbrm-1.0-beta1.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: SBVR
+    version: '1.5'
+  :file: data/sbvr-1.5.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: SCCP
@@ -521,14 +886,29 @@
   :file: data/sce-1.0.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: SCRPT
+    version: '1.1'
+  :file: data/scrpt-1.1.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: SDMN
     version: '1.0'
   :file: data/sdmn-1.0.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: SDO
+    version: '1.1'
+  :file: data/sdo-1.1.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: SDRP
     version: '1.0'
   :file: data/sdrp-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: SEC
+    version: '1.8'
+  :file: data/sec-1.8.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: SENSR
@@ -556,6 +936,11 @@
   :file: data/smartant-1.0.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: SMM
+    version: '1.2'
+  :file: data/smm-1.2.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: SMOF
     version: '1.0'
   :file: data/smof-1.0.yaml
@@ -576,6 +961,11 @@
   :file: data/socp-1.0.1.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: SOLM
+    version: '1.2'
+  :file: data/solm-1.2.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: SOPES
     version: '1.0'
   :file: data/sopes-1.0.yaml
@@ -584,6 +974,26 @@
     acronym: SPDX
     version: '3.0'
   :file: data/spdx-3.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: SPECTRA
+    version: 1.0 beta
+  :file: data/spectra-1.0-beta1.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: SPEM
+    version: '2.0'
+  :file: data/spem-2.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: SPMS
+    version: '1.4'
+  :file: data/spms-1.4.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: SPTP
+    version: '1.1'
+  :file: data/sptp-1.1.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: ST
@@ -606,6 +1016,16 @@
   :file: data/sym-1.0.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: SysML
+    version: '2.0'
+  :file: data/sysml-2.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: SysPhS
+    version: '1.1'
+  :file: data/sysphs-1.1.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: SystemsModelingAPI
     version: '1.0'
   :file: data/systemsmodelingapi-1.0.yaml
@@ -614,6 +1034,11 @@
     acronym: TCI
     version: '1.0'
   :file: data/tci-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: TDAI
+    version: 1.1 beta
+  :file: data/tdai-1.1-beta1.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: TelcoML
@@ -626,416 +1051,6 @@
   :file: data/testif-1.0.yaml
 - :id:
     _type: pubid:omg:specification
-    acronym: TLOG
-    version: 1.1.2
-  :file: data/tlog-1.1.2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: TMN
-    version: '1.0'
-  :file: data/tmn-1.0.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: TRADE
-    version: '1.0'
-  :file: data/trade-1.0.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: TSAS
-    version: '1.0'
-  :file: data/tsas-1.0.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: TSKSES
-    version: '1.0'
-  :file: data/tskses-1.0.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: UMLDI
-    version: '1.0'
-  :file: data/umldi-1.0.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: UPR
-    version: '1.0'
-  :file: data/upr-1.0.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: VIDEOANALYTICS
-    version: '1.0'
-  :file: data/videoanalytics-1.0.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: VOICP
-    version: '1.0'
-  :file: data/voicp-1.0.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: WfMF
-    version: '1.2'
-  :file: data/wfmf-1.2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: WSDL2C
-    version: '1.0'
-  :file: data/wsdl2c-1.0.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: XUSP
-    version: '1.0'
-  :file: data/xusp-1.0.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: ZIOP
-    version: '1.0'
-  :file: data/ziop-1.0.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: ADA
-    version: '1.3'
-  :file: data/ada-1.3.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: ALF
-    version: '1.1'
-  :file: data/alf-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: AMI4CCM
-    version: '1.1'
-  :file: data/ami4ccm-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: AMSM
-    version: '1.1'
-  :file: data/amsm-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: ASCQM
-    version: '1.1'
-  :file: data/ascqm-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: BMM
-    version: '1.3'
-  :file: data/bmm-1.3.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: BPMN
-    version: 2.0.2
-  :file: data/bpmn-2.0.2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: C2INAV
-    version: '1.3'
-  :file: data/c2inav-1.3.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: C2MS
-    version: 1.2.1
-  :file: data/c2ms-1.2.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: C2WSDL
-    version: 1.2.1
-  :file: data/c2wsdl-1.2.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: CAD
-    version: '1.2'
-  :file: data/cad-1.2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: CCM
-    version: '4.0'
-  :file: data/ccm-4.0.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: CMMN
-    version: '1.1'
-  :file: data/cmmn-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: Commons
-    version: '1.3'
-  :file: data/commons-1.3.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: CORBA
-    version: '3.4'
-  :file: data/corba-3.4.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: CPP
-    version: '1.3'
-  :file: data/cpp-1.3.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: CPP11
-    version: '1.7'
-  :file: data/cpp11-1.7.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: CSRM
-    version: '1.1'
-  :file: data/csrm-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: CTS2
-    version: '1.2'
-  :file: data/cts2-1.2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: DAIS
-    version: '1.1'
-  :file: data/dais-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: DD
-    version: '1.1'
-  :file: data/dd-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: DDS
-    version: '1.4'
-  :file: data/dds-1.4.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: DDS4CCM
-    version: '1.1'
-  :file: data/dds4ccm-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: DSS
-    version: '2.0'
-  :file: data/dss-2.0.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: EVNT
-    version: '1.2'
-  :file: data/evnt-1.2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: EVoT
-    version: '2.0'
-  :file: data/evot-2.0.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: EXPRESS
-    version: '1.1'
-  :file: data/express-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: FIGI
-    version: '1.3'
-  :file: data/figi-1.3.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: FUML
-    version: '1.5'
-  :file: data/fuml-1.5.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: GENE
-    version: '1.1'
-  :file: data/gene-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: I2JAV
-    version: '1.3'
-  :file: data/i2jav-1.3.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: IDL
-    version: '4.2'
-  :file: data/idl-4.2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: JAV2I
-    version: '1.4'
-  :file: data/jav2i-1.4.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: KDM
-    version: '1.4'
-  :file: data/kdm-1.4.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: LCC
-    version: '1.2'
-  :file: data/lcc-1.2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: LFCYC
-    version: '1.2'
-  :file: data/lfcyc-1.2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: LtLOG
-    version: '1.1'
-  :file: data/ltlog-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: MARTE
-    version: '1.3'
-  :file: data/marte-1.3.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: MOF
-    version: 2.5.1
-  :file: data/mof-2.5.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: MVF
-    version: '1.1'
-  :file: data/mvf-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: NAM
-    version: '1.3'
-  :file: data/nam-1.3.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: NOT
-    version: '1.1'
-  :file: data/not-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: OCL
-    version: '2.4'
-  :file: data/ocl-2.4.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: ODM
-    version: '1.1'
-  :file: data/odm-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: OTS
-    version: '1.1'
-  :file: data/ots-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: PIDS
-    version: '1.1'
-  :file: data/pids-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: PLM
-    version: '2.1'
-  :file: data/plm-2.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: PSCS
-    version: '1.2'
-  :file: data/pscs-1.2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: PSS
-    version: '2.0'
-  :file: data/pss-2.0.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: PYTH
-    version: '1.2'
-  :file: data/pyth-1.2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: QFTP
-    version: '1.1'
-  :file: data/qftp-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: QVT
-    version: '1.3'
-  :file: data/qvt-1.3.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: RCLM
-    version: '1.2'
-  :file: data/rclm-1.2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: ReqIF
-    version: '1.2'
-  :file: data/reqif-1.2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: RLS
-    version: '1.1'
-  :file: data/rls-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: RoIS
-    version: '2.0'
-  :file: data/rois-2.0.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: ROSO
-    version: '1.1'
-  :file: data/roso-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: RTC
-    version: '1.1'
-  :file: data/rtc-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: SBVR
-    version: '1.5'
-  :file: data/sbvr-1.5.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: SCRPT
-    version: '1.1'
-  :file: data/scrpt-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: SDO
-    version: '1.1'
-  :file: data/sdo-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: SEC
-    version: '1.8'
-  :file: data/sec-1.8.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: SMM
-    version: '1.2'
-  :file: data/smm-1.2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: SOLM
-    version: '1.2'
-  :file: data/solm-1.2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: SPEM
-    version: '2.0'
-  :file: data/spem-2.0.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: SPMS
-    version: '1.4'
-  :file: data/spms-1.4.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: SPTP
-    version: '1.1'
-  :file: data/sptp-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: SysML
-    version: '2.0'
-  :file: data/sysml-2.0.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: SysPhS
-    version: '1.1'
-  :file: data/sysphs-1.1.yaml
-- :id:
-    _type: pubid:omg:specification
     acronym: TEX
     version: '1.1'
   :file: data/tex-1.1.yaml
@@ -1046,14 +1061,39 @@
   :file: data/time-1.1.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: TLOG
+    version: 1.1.2
+  :file: data/tlog-1.1.2.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: TMN
+    version: '1.0'
+  :file: data/tmn-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: TOIF
     version: '1.3'
   :file: data/toif-1.3.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: TRADE
+    version: '1.0'
+  :file: data/trade-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: TRANS
     version: '1.4'
   :file: data/trans-1.4.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: TSAS
+    version: '1.0'
+  :file: data/tsas-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: TSKSES
+    version: '1.0'
+  :file: data/tskses-1.0.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: UAF
@@ -1071,6 +1111,11 @@
   :file: data/uml-2.5.1.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: UMLDI
+    version: '1.0'
+  :file: data/umldi-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: UMS
     version: 2.0.1
   :file: data/ums-2.0.1.yaml
@@ -1086,9 +1131,29 @@
   :file: data/upos-1.16.1.yaml
 - :id:
     _type: pubid:omg:specification
+    acronym: UPR
+    version: '1.0'
+  :file: data/upr-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: UTP2
+    version: 2.3 beta
+  :file: data/utp2-2.3-beta1.yaml
+- :id:
+    _type: pubid:omg:specification
     acronym: VDML
     version: '1.1'
   :file: data/vdml-1.1.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: VIDEOANALYTICS
+    version: '1.0'
+  :file: data/videoanalytics-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: VOICP
+    version: '1.0'
+  :file: data/voicp-1.0.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: VSIPL
@@ -1099,6 +1164,16 @@
     acronym: WATM
     version: '1.2'
   :file: data/watm-1.2.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: WfMF
+    version: '1.2'
+  :file: data/wfmf-1.2.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: WSDL2C
+    version: '1.0'
+  :file: data/wsdl2c-1.0.yaml
 - :id:
     _type: pubid:omg:specification
     acronym: XMI
@@ -1116,207 +1191,11 @@
   :file: data/xtce-1.3.yaml
 - :id:
     _type: pubid:omg:specification
-    acronym: ALMAS
-    version: 1.5 beta
-    part: Beta1
-  :file: data/almas-1.5-beta1.yaml
+    acronym: XUSP
+    version: '1.0'
+  :file: data/xusp-1.0.yaml
 - :id:
     _type: pubid:omg:specification
-    acronym: BACM
-    version: 1.2 beta
-    part: Beta1
-  :file: data/bacm-1.2-beta1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: BKPMN
-    version: 1.0 beta
-    part: Beta1
-  :file: data/bkpmn-1.0-beta1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: DMN
-    version: 1.7 beta
-    part: Beta1
-  :file: data/dmn-1.7-beta1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: DPROD
-    version: 1.0 beta 2
-    part: Beta2
-  :file: data/dprod-1.0-beta2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: Essence
-    version: 2.0 beta 2
-    part: Beta2
-  :file: data/essence-2.0-beta2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: FACEv2
-    version: 1.0 beta 2
-    part: Beta2
-  :file: data/facev2-1.0-beta2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: GEMS
-    version: 1.7 beta
-    part: Beta1
-  :file: data/gems-1.7-beta1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: HAL4RT
-    version: 1.0 beta
-    part: Beta1
-  :file: data/hal4rt-1.0-beta1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: MDMI
-    version: 2.0 beta 2
-    part: Beta2
-  :file: data/mdmi-2.0-beta2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: OARIS
-    version: 3.0 beta 2
-    part: Beta2
-  :file: data/oaris-3.0-beta2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: RAAML
-    version: 1.2 beta
-    part: Beta1
-  :file: data/raaml-1.2-beta1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: SACM
-    version: 2.4 beta
-    part: Beta1
-  :file: data/sacm-2.4-beta1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: SBRM
-    version: 1.0 beta
-    part: Beta1
-  :file: data/sbrm-1.0-beta1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: TDAI
-    version: 1.1 beta
-    part: Beta1
-  :file: data/tdai-1.1-beta1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: UTP2
-    version: 2.3 beta
-    part: Beta1
-  :file: data/utp2-2.3-beta1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: ALMAS
-    version: 1.5 beta
-  :file: data/almas-1.5-beta1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: BACM
-    version: 1.2 beta
-  :file: data/bacm-1.2-beta1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: BKPMN
-    version: 1.0 beta
-  :file: data/bkpmn-1.0-beta1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: DMN
-    version: 1.7 beta
-  :file: data/dmn-1.7-beta1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: DPROD
-    version: 1.0 beta 2
-  :file: data/dprod-1.0-beta2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: Essence
-    version: 2.0 beta 2
-  :file: data/essence-2.0-beta2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: FACEv2
-    version: 1.0 beta 2
-  :file: data/facev2-1.0-beta2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: GEMS
-    version: 1.7 beta
-  :file: data/gems-1.7-beta1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: HAL4RT
-    version: 1.0 beta
-  :file: data/hal4rt-1.0-beta1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: MDMI
-    version: 2.0 beta 2
-  :file: data/mdmi-2.0-beta2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: OARIS
-    version: 3.0 beta 2
-  :file: data/oaris-3.0-beta2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: RAAML
-    version: 1.2 beta
-  :file: data/raaml-1.2-beta1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: SACM
-    version: 2.4 beta
-  :file: data/sacm-2.4-beta1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: SBRM
-    version: 1.0 beta
-  :file: data/sbrm-1.0-beta1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: SPECTRA
-    version: 1.0 beta
-  :file: data/spectra-1.0-beta1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: TDAI
-    version: 1.1 beta
-  :file: data/tdai-1.1-beta1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: UTP2
-    version: 2.3 beta
-  :file: data/utp2-2.3-beta1.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: DPROD
-    version: '2'
-  :file: data/dprod-1.0-beta2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: Essence
-    version: '2'
-  :file: data/essence-2.0-beta2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: FACEv2
-    version: '2'
-  :file: data/facev2-1.0-beta2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: MDMI
-    version: '2'
-  :file: data/mdmi-2.0-beta2.yaml
-- :id:
-    _type: pubid:omg:specification
-    acronym: OARIS
-    version: '2'
-  :file: data/oaris-3.0-beta2.yaml
+    acronym: ZIOP
+    version: '1.0'
+  :file: data/ziop-1.0.yaml
