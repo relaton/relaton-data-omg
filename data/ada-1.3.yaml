@@ -1,7 +1,7 @@
 ---
 id: OMGADA13
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-28'
 title:
 - language: en
   script: Latn
@@ -11,7 +11,7 @@ source:
 - type: src
   content: https://www.omg.org/spec/ADA/1.3/About-ADA
 - type: pdf
-  content: https://www.omg.org/spec/ADA/1.3/PDF
+  content: https://www.omg.org/spec/ADA/1.3/PDF/changebar
 docidentifier:
 - content: OMG ADA 1.3
   type: OMG

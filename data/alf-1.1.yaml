@@ -1,7 +1,7 @@
 ---
 id: OMGALF11
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-28'
 title:
 - language: en
   script: Latn
@@ -11,7 +11,7 @@ source:
 - type: src
   content: https://www.omg.org/spec/ALF/1.1/About-ALF
 - type: pdf
-  content: https://www.omg.org/spec/ALF/1.1/PDF
+  content: https://www.omg.org/spec/ALF/1.1/PDF/changebar
 docidentifier:
 - content: OMG ALF 1.1
   type: OMG

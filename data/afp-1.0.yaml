@@ -1,7 +1,7 @@
 ---
 id: OMGAFP10
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-28'
 title:
 - language: en
   script: Latn
@@ -11,7 +11,7 @@ source:
 - type: src
   content: https://www.omg.org/spec/AFP/1.0/About-AFP
 - type: pdf
-  content: https://www.omg.org/spec/AFP/1.0/PDF
+  content: https://www.omg.org/spec/AFP/ISO/19515/PDF
 docidentifier:
 - content: OMG AFP 1.0
   type: OMG
