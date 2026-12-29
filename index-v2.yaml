@@ -1284,3 +1284,13 @@
     acronym: ZIOP
     version: '1.0'
   :file: data/ziop-1.0.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: RoIS
+    version: 2.1 beta
+  :file: data/rois-2.1-beta1.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: RoIS
+    version: 2.1 Beta1
+  :file: data/rois-2.1-beta1.yaml

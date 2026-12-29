@@ -337,6 +337,8 @@
   :file: data/rms-1.0.yaml
 - :id: OMG RoIS 2.0
   :file: data/rois-2.0.yaml
+- :id: OMG RoIS 2.1 beta
+  :file: data/rois-2.1-beta1.yaml
 - :id: OMG ROSO 1.1
   :file: data/roso-1.1.yaml
 - :id: OMG RT 1.2

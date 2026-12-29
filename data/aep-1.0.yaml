@@ -1,7 +1,7 @@
 ---
 id: OMGAEP10
 schema_version: v1.5.6
-fetched: '2026-12-28'
+fetched: '2026-12-29'
 title:
 - language: en
   script: Latn
@@ -11,7 +11,7 @@ source:
 - type: src
   content: https://www.omg.org/spec/AEP/1.0/About-AEP
 - type: pdf
-  content: https://www.omg.org/spec/AEP/20151204/AutomatedEnhancementPoints.xmi
+  content: https://www.omg.org/spec/AEP/1.0/PDF
 docidentifier:
 - content: OMG AEP 1.0
   type: OMG
