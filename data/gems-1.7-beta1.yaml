@@ -1,7 +1,7 @@
 ---
 id: OMGGEMS17beta
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-31'
 title:
 - language: en
   script: Latn
@@ -24,7 +24,9 @@ version:
 abstract:
 - language: en
   script: Latn
-  content: "The GEMS specification defines a lightweight standard for the control and status of typical ground equipment found in\r\nthe space domain using a model driven approach."
+  content: |-
+    The GEMS specification defines a lightweight standard for the control and status of typical ground equipment found in
+    the space domain using a model driven approach.
 status:
   stage:
     content: beta

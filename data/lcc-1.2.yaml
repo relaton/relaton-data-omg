@@ -1,7 +1,7 @@
 ---
 id: OMGLCC12
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-31'
 title:
 - language: en
   script: Latn
@@ -24,7 +24,24 @@ version:
 abstract:
 - language: en
   script: Latn
-  content: "Languages, Countries and Codes (LCC) Specification and Ontologies\r\n\r\nThe Languages, Countries, and Codes (LCC) Specification provides metamodels, in the form of ontologies, and model files that consist of individuals defined by those metamodels, representing commonly used codes for the representation of languages and regions, including countries and their subdivisions. While most organizations recognize the ISO 639 standard as the primary source for definition of languages world-wide, and many organizations use the country codes contained in ISO 3166, most governments maintain their own extensions and modifications to the ISO 3166 codes for political and other purposes.\r\n\r\nLCC includes:\r\n   - Core ontologies that provide the 'schema' for the ISO and United Nations code sets\r\n   - Language codes corresponding to ISO 639-1 and 639-2\r\n   - Country codes corresponding to ISO 3166-1\r\n   - Country subdivision codes corresponding to ISO 3166-2\r\n   - Region codes specified in the UN M49 code set\r\n   \r\nThe ontologies are partitioned such that they can be extended as appropriate for various national and international government purposes, as well as mapped to other code systems for countries or regions including those used by the International Olympic Committee and others.  For more information, please see the Object Management Group (OMG) [specification home page](https://www.omg.org/spec/LCC)."
+  content: "Languages, Countries and Codes (LCC) Specification and Ontologies\n\nThe
+    Languages, Countries, and Codes (LCC) Specification provides metamodels, in the
+    form of ontologies, and model files that consist of individuals defined by those
+    metamodels, representing commonly used codes for the representation of languages
+    and regions, including countries and their subdivisions. While most organizations
+    recognize the ISO 639 standard as the primary source for definition of languages
+    world-wide, and many organizations use the country codes contained in ISO 3166,
+    most governments maintain their own extensions and modifications to the ISO 3166
+    codes for political and other purposes.\n\nLCC includes:\n   - Core ontologies
+    that provide the 'schema' for the ISO and United Nations code sets\n   - Language
+    codes corresponding to ISO 639-1 and 639-2\n   - Country codes corresponding to
+    ISO 3166-1\n   - Country subdivision codes corresponding to ISO 3166-2\n   - Region
+    codes specified in the UN M49 code set\n   \nThe ontologies are partitioned such
+    that they can be extended as appropriate for various national and international
+    government purposes, as well as mapped to other code systems for countries or
+    regions including those used by the International Olympic Committee and others.
+    \ For more information, please see the Object Management Group (OMG) [specification
+    home page](https://www.omg.org/spec/LCC)."
 status:
   stage:
     content: formal

@@ -1,7 +1,7 @@
 ---
 id: OMGUPDM211
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-31'
 title:
 - language: en
   script: Latn
@@ -24,7 +24,13 @@ version:
 abstract:
 - language: en
   script: Latn
-  content: "UPDM 2.1.1 supports the capability to:\r\n- model architectures for a broad range of complex systems, which may include hardware, software, data, personnel, and facility elements;\r\n- model consistent architectures for system-of-systems down to lower levels of design and implementation;\r\n- model service oriented architectures;\r\n- support the analysis, specification, design, and verification of complex systems; and\r\n- improve the ability to exchange architecture information among related tools that are UML based and tools that are based on other standards."
+  content: |-
+    UPDM 2.1.1 supports the capability to:
+    - model architectures for a broad range of complex systems, which may include hardware, software, data, personnel, and facility elements;
+    - model consistent architectures for system-of-systems down to lower levels of design and implementation;
+    - model service oriented architectures;
+    - support the analysis, specification, design, and verification of complex systems; and
+    - improve the ability to exchange architecture information among related tools that are UML based and tools that are based on other standards.
 status:
   stage:
     content: formal

@@ -1,7 +1,7 @@
 ---
 id: OMGMARTE13
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-31'
 title:
 - language: en
   script: Latn
@@ -24,7 +24,26 @@ version:
 abstract:
 - language: en
   script: Latn
-  content: "This specification of a UML? profile adds capabilities to UML for model-driven development of Real Time and Embedded Systems (RTES). This extension, called the UML profile for MARTE (in short MARTE for Modeling and Analysis of Real-Time and Embedded systems), provides support for specification, design, and verification/validation stages. MARTE defines foundations for model-based descriptions of real time and embedded systems. These core concepts are then refined for both modeling and analyzing concerns. Modeling parts provides support required from specification to detailed design of real-time and embedded characteristics of systems. MARTE concerns also model-based analysis. In this sense, the intent is not to define new techniques for analyzing real-time and embedded systems, but to support them. Hence, it provides facilities to annotate models with information required to perform specific analysis. Especially, MARTE focuses on performance and schedulability analysis. But, it defines also a general analysis framework that intends to refine/specialize any other kind of analysis.\r\nAmong others, the benefits of using this profile are thus:\r\n? Providing a common way of modeling both hardware and software aspects of an RTES in order to improve communication between developers. \r\n? Enabling interoperability between development tools used for specification, design, verification, code generation, etc.\r\n? Fostering the construction of models that may be used to make quantitative predictions regarding real-time and embedded features of systems taking into account both hardware and software characteristics."
+  content: "This specification of a UML? profile adds capabilities to UML for model-driven
+    development of Real Time and Embedded Systems (RTES). This extension, called the
+    UML profile for MARTE (in short MARTE for Modeling and Analysis of Real-Time and
+    Embedded systems), provides support for specification, design, and verification/validation
+    stages. MARTE defines foundations for model-based descriptions of real time and
+    embedded systems. These core concepts are then refined for both modeling and analyzing
+    concerns. Modeling parts provides support required from specification to detailed
+    design of real-time and embedded characteristics of systems. MARTE concerns also
+    model-based analysis. In this sense, the intent is not to define new techniques
+    for analyzing real-time and embedded systems, but to support them. Hence, it provides
+    facilities to annotate models with information required to perform specific analysis.
+    Especially, MARTE focuses on performance and schedulability analysis. But, it
+    defines also a general analysis framework that intends to refine/specialize any
+    other kind of analysis.\nAmong others, the benefits of using this profile are
+    thus:\n? Providing a common way of modeling both hardware and software aspects
+    of an RTES in order to improve communication between developers. \n? Enabling
+    interoperability between development tools used for specification, design, verification,
+    code generation, etc.\n? Fostering the construction of models that may be used
+    to make quantitative predictions regarding real-time and embedded features of
+    systems taking into account both hardware and software characteristics."
 status:
   stage:
     content: formal

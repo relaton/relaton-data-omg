@@ -1,7 +1,7 @@
 ---
 id: OMGSPDX30
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-31'
 title:
 - language: en
   script: Latn
@@ -24,7 +24,10 @@ version:
 abstract:
 - language: en
   script: Latn
-  content: "The System Package Data Exchange (SPDX®) specification defines an open standard for communicating bill of materials (BOM) information for different topic areas.\r\nSPDX defines an underlying data model as well as multiple serialization formats to encode that data model.\r\nSPDX metadata includes details about creation and distribution, including the following:\r\n"
+  content: |
+    The System Package Data Exchange (SPDX®) specification defines an open standard for communicating bill of materials (BOM) information for different topic areas.
+    SPDX defines an underlying data model as well as multiple serialization formats to encode that data model.
+    SPDX metadata includes details about creation and distribution, including the following:
 status:
   stage:
     content: formal

@@ -1,7 +1,7 @@
 ---
 id: OMGCORBA34
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-31'
 title:
 - language: en
   script: Latn
@@ -24,7 +24,24 @@ version:
 abstract:
 - language: en
   script: Latn
-  content: "Part 1 specifies the CORBA Object Model and uses concepts from that model to define the operation of the\r\nObject Request Broker (ORB). The ORB is the basic mechanism by which objects transparently make requests to - and\r\nreceive responses from - each other on the same machine or across a network. A client need not be aware of the\r\nmechanisms used to communicate with or activate an object, how the object is implemented, or where the object is\r\nlocated.\r\n\r\nPart 2 specifies a comprehensive, flexible approach to supporting networks of objects that are distributed across\r\nand managed by multiple, heterogeneous CORBA-compliant Object Request Brokers (ORBs). The approach to inter-ORB\r\noperation is universal, because elements can be combined in many ways to satisfy a very broad range of needs.\r\n\r\nPart 3 defines the syntax and semantics of a component model (CCM), based on CORBA IDL, and its corresponding meta-model, \r\ngeneric interaction support allowing to define new interactions in CCM, a language to describe the structure and state of \r\ncomponent implementations and its corresponding meta-model, a programming model for constructing component \r\nimplementations, a runtime environment for component implementations, interaction between components and \r\nEnterprise Java Beans, meta-data for describing component-based applications and interfaces for their deployment,\r\nand a lightweight subset of the component model, programming model and runtime environment."
+  content: "Part 1 specifies the CORBA Object Model and uses concepts from that model
+    to define the operation of the\nObject Request Broker (ORB). The ORB is the basic
+    mechanism by which objects transparently make requests to - and\nreceive responses
+    from - each other on the same machine or across a network. A client need not be
+    aware of the\nmechanisms used to communicate with or activate an object, how the
+    object is implemented, or where the object is\nlocated.\n\nPart 2 specifies a
+    comprehensive, flexible approach to supporting networks of objects that are distributed
+    across\nand managed by multiple, heterogeneous CORBA-compliant Object Request
+    Brokers (ORBs). The approach to inter-ORB\noperation is universal, because elements
+    can be combined in many ways to satisfy a very broad range of needs.\n\nPart 3
+    defines the syntax and semantics of a component model (CCM), based on CORBA IDL,
+    and its corresponding meta-model, \ngeneric interaction support allowing to define
+    new interactions in CCM, a language to describe the structure and state of \ncomponent
+    implementations and its corresponding meta-model, a programming model for constructing
+    component \nimplementations, a runtime environment for component implementations,
+    interaction between components and \nEnterprise Java Beans, meta-data for describing
+    component-based applications and interfaces for their deployment,\nand a lightweight
+    subset of the component model, programming model and runtime environment."
 status:
   stage:
     content: formal

@@ -1,7 +1,7 @@
 ---
 id: OMGPSUM10
 schema_version: v1.5.6
-fetched: '2026-12-08'
+fetched: '2026-12-31'
 title:
 - language: en
   script: Latn
@@ -24,7 +24,10 @@ version:
 abstract:
 - language: en
   script: Latn
-  content: "The Precise Semantics for Uncertainty Modeling (PSUM) version 1.0 builds the foundation for developing uncertainty modeling solutions, to guide the implementation of uncertainty modeling tools, to provide the basis for developing training materials and resources in the application of uncertainty modeling, and to serve as the cornerstone of proposing future revisions and extensions of uncertainty modeling solutions.\r\n\r\nThe PSUM metamodel is defined using the MOF meta-modeling language, to be consistent with other models defined by OMG."
+  content: |-
+    The Precise Semantics for Uncertainty Modeling (PSUM) version 1.0 builds the foundation for developing uncertainty modeling solutions, to guide the implementation of uncertainty modeling tools, to provide the basis for developing training materials and resources in the application of uncertainty modeling, and to serve as the cornerstone of proposing future revisions and extensions of uncertainty modeling solutions.
+
+    The PSUM metamodel is defined using the MOF meta-modeling language, to be consistent with other models defined by OMG.
 status:
   stage:
     content: formal

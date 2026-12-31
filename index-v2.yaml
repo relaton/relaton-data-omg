@@ -1294,3 +1294,13 @@
     acronym: RoIS
     version: 2.1 Beta1
   :file: data/rois-2.1-beta1.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: ROSO
+    version: 1.2 beta
+  :file: data/roso-1.2-beta1.yaml
+- :id:
+    _type: pubid:omg:specification
+    acronym: ROSO
+    version: 1.2 Beta1
+  :file: data/roso-1.2-beta1.yaml
