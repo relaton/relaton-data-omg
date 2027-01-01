@@ -1,9 +1,9 @@
 {
   "repository": "relaton/relaton-data-omg",
   "workflow": "Crawler",
-  "run_id": "53035334399",
+  "run_id": "53199264765",
   "run_attempt": "1",
-  "source_revision": "c4fc96d7b5e96103f200f4a36742a6195263bd0c",
+  "source_revision": "c51af079e958550a4a9fdef6c8f305e3c3133048",
   "crawler": "bundle exec relaton-fetch omg",
-  "crawled_at": "2026-12-31T20:53:52Z"
+  "crawled_at": "2027-01-01T21:13:55Z"
 }
